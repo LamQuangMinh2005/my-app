@@ -1,0 +1,87 @@
+.footer {
+  background-color: #31a8dd;
+  color: white;
+  font-family: sans-serif;
+  margin: 0px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  flex-wrap: wrap;
+  background-image: url('hhttps://media.istockphoto.com/id/1386705180/vi/anh/n%E1%BB%81n-xanh-tr%E1%BB%ABu-t%C6%B0%E1%BB%A3ng.jpg?s=612x612&w=0&k=20&c=Mbl_2w2aXkM-K6Wr-X-UiSEAsezuo9rNHCx82kXRne4='); /* nếu có */
+  background-size: cover;
+}
+
+.footer-brand {
+  max-width: 300px;
+  text-align: center;
+}
+
+.footer-brand .logo {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.chinese-text {
+  color: red;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.social-icons img {
+  width: 30px;
+  margin: 5px;
+  transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.footer-contact {
+  max-width: 450px;
+}
+
+.footer-contact h3 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+.footer-contact .highlight {
+  color: yellow;
+  font-weight: bold;
+}
+
+.footer-fb img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 5px;
+}
+
+/* Bottom footer */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  background-color: #1c7eae;
+  padding: 10px 30px;
+  font-size: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.left-btn {
+  margin: 5px 0;
+}
+
+.design {
+  margin: 5px 0;
+}

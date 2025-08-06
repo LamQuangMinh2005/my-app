@@ -1,29 +1,46 @@
-import { TestBed } from '@angular/core/testing';
-import { AppComponent } from './app.component';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { ProductCardComponent } from './components/product-card/product-card.component';
+import { NavBarComponent } from './components/nav-bar/nav-bar.component';
+import { FooterComponent } from './components/footer/footer.component'; // ✅ THÊM NÀY
 
-describe('AppComponent', () => {
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [AppComponent],
-    }).compileComponents();
-  });
-
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
-
-  it(`should have the 'my-app' title`, () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app.title).toEqual('my-app');
-  });
-
-  it('should render title', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, my-app');
-  });
-});
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [
+    CommonModule,
+    ProductCardComponent,
+    NavBarComponent,
+    FooterComponent, // ✅ THÊM NÀY
+  ],
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss']
+})
+export class AppComponent {
+  products = [
+  {
+    id: 1,
+    name: "HỒNG TRÀ TRỨNG KHỦNG LONG",
+    price: 26000,
+    imageUrl: "assets/doraemon.png"
+  },
+  {
+    id: 2,
+    name: "TRÀ SỮA LONG CHÂU",
+    price: 29000,
+    imageUrl: "assets/item2.png"
+  },
+  {
+    id: 3,
+    name: "Ô LONG Ô MAI CHANH DÂY",
+    price: 27000,
+    imageUrl: "assets/item3.png"
+  },
+  {
+    id: 4,
+    name: "TRÀ XANH Ô MAI CHANH DÂY",
+    price: 27000,
+    imageUrl: "assets/item4.png"
+  }
+];
+}

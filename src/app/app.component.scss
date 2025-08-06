@@ -1,0 +1,26 @@
+#container {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding: 30px;
+}
+
+.logo-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+
+  img {
+    width: 150px;
+    height: auto;
+  }
+}
+
+.section-title {
+  text-align: center;
+  color: #7A7A73;
+  font-weight: 700;
+  font-size: 26px;
+  margin: 15px 0;
+  font-family: sans-serif;
+}
